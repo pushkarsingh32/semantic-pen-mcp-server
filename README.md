@@ -2,6 +2,10 @@
 
 The official MCP server for **Semantic Pen** - an advanced **AI article generator** and **SEO content writer**. Create, manage, and optimize SEO-friendly articles directly from Claude Code and Cursor with powerful AI automation.
 
+<a href="https://glama.ai/mcp/servers/@pushkarsingh32/semantic-pen-mcp-server">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@pushkarsingh32/semantic-pen-mcp-server/badge" alt="Semantic Pen Server MCP server" />
+</a>
+
 ## Quick Setup (Recommended)
 
 Just add this to your MCP configuration - no installation required!
